@@ -1,0 +1,619 @@
+{
+  "version": 1,
+  "fecha": "2026-12-12",
+  "criterio": "Identificadores literales, no equivalencias inferidas. Afirmaciones documentales, no filiaciones validadas.",
+  "ascendientes": [
+    {
+      "id": "0001E02920",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-007",
+          "posicion": "Abuela paterna",
+          "fuente": "ejemplares/hembras/LOS-007-maragata.md"
+        },
+        {
+          "ejemplar": "LOS-007",
+          "posicion": "Abuela materna",
+          "fuente": "ejemplares/hembras/LOS-007-maragata.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880054835",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-007",
+          "posicion": "Abuelo paterno",
+          "fuente": "ejemplares/hembras/LOS-007-maragata.md"
+        },
+        {
+          "ejemplar": "LOS-007",
+          "posicion": "Abuelo materno",
+          "fuente": "ejemplares/hembras/LOS-007-maragata.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880054918",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-004",
+          "posicion": "Abuela paterna",
+          "fuente": "ejemplares/hembras/LOS-004-zugali.md"
+        },
+        {
+          "ejemplar": "LOS-004",
+          "posicion": "Abuela materna",
+          "fuente": "ejemplares/hembras/LOS-004-zugali.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880089855",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-001",
+          "posicion": "Abuela paterna",
+          "fuente": "ejemplares/hembras/LOS-001-zamora.md"
+        },
+        {
+          "ejemplar": "LOS-001",
+          "posicion": "Abuela materna",
+          "fuente": "ejemplares/hembras/LOS-001-zamora.md"
+        },
+        {
+          "ejemplar": "LOS-002",
+          "posicion": "Abuela paterna",
+          "fuente": "ejemplares/hembras/LOS-002-comisaria.md"
+        },
+        {
+          "ejemplar": "LOS-002",
+          "posicion": "Abuela materna",
+          "fuente": "ejemplares/hembras/LOS-002-comisaria.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880089948",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-003",
+          "posicion": "Madre",
+          "fuente": "ejemplares/hembras/LOS-003-cazorla.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880089967",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-001",
+          "posicion": "Padre",
+          "fuente": "ejemplares/hembras/LOS-001-zamora.md"
+        },
+        {
+          "ejemplar": "LOS-002",
+          "posicion": "Padre",
+          "fuente": "ejemplares/hembras/LOS-002-comisaria.md"
+        },
+        {
+          "ejemplar": "LOS-003",
+          "posicion": "Padre",
+          "fuente": "ejemplares/hembras/LOS-003-cazorla.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880089968",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-007",
+          "posicion": "Padre",
+          "fuente": "ejemplares/hembras/LOS-007-maragata.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880090103",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-004",
+          "posicion": "Madre",
+          "fuente": "ejemplares/hembras/LOS-004-zugali.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880090111",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-004",
+          "posicion": "Padre",
+          "fuente": "ejemplares/hembras/LOS-004-zugali.md"
+        },
+        {
+          "ejemplar": "LOS-005",
+          "posicion": "Padre",
+          "fuente": "ejemplares/hembras/LOS-005-zadora-ii.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880090124",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-009",
+          "posicion": "Madre",
+          "fuente": "ejemplares/sementales/LOS-009-salomon.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880090313",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-006",
+          "posicion": "Padre",
+          "fuente": "ejemplares/hembras/LOS-006-albalapa.md"
+        },
+        {
+          "ejemplar": "LOS-008",
+          "posicion": "Padre",
+          "fuente": "ejemplares/hembras/LOS-008-lula.md"
+        },
+        {
+          "ejemplar": "LOS-009",
+          "posicion": "Padre",
+          "fuente": "ejemplares/sementales/LOS-009-salomon.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880090463",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-006",
+          "posicion": "Madre",
+          "fuente": "ejemplares/hembras/LOS-006-albalapa.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880090486",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-001",
+          "posicion": "Madre",
+          "fuente": "ejemplares/hembras/LOS-001-zamora.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880090493",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-002",
+          "posicion": "Madre",
+          "fuente": "ejemplares/hembras/LOS-002-comisaria.md"
+        }
+      ]
+    },
+    {
+      "id": "724080880090574",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-008",
+          "posicion": "Madre",
+          "fuente": "ejemplares/hembras/LOS-008-lula.md"
+        }
+      ]
+    },
+    {
+      "id": "982009100639750",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-005",
+          "posicion": "Abuela paterna",
+          "fuente": "ejemplares/hembras/LOS-005-zadora-ii.md"
+        },
+        {
+          "ejemplar": "LOS-005",
+          "posicion": "Abuela materna",
+          "fuente": "ejemplares/hembras/LOS-005-zadora-ii.md"
+        }
+      ]
+    },
+    {
+      "id": "982009100725193",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-006",
+          "posicion": "Abuelo paterno",
+          "fuente": "ejemplares/hembras/LOS-006-albalapa.md"
+        },
+        {
+          "ejemplar": "LOS-006",
+          "posicion": "Abuelo materno",
+          "fuente": "ejemplares/hembras/LOS-006-albalapa.md"
+        },
+        {
+          "ejemplar": "LOS-008",
+          "posicion": "Abuelo paterno",
+          "fuente": "ejemplares/hembras/LOS-008-lula.md"
+        },
+        {
+          "ejemplar": "LOS-009",
+          "posicion": "Abuelo paterno",
+          "fuente": "ejemplares/sementales/LOS-009-salomon.md"
+        },
+        {
+          "ejemplar": "LOS-009",
+          "posicion": "Abuelo materno",
+          "fuente": "ejemplares/sementales/LOS-009-salomon.md"
+        }
+      ]
+    },
+    {
+      "id": "982009100775480",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-004",
+          "posicion": "Abuelo paterno",
+          "fuente": "ejemplares/hembras/LOS-004-zugali.md"
+        },
+        {
+          "ejemplar": "LOS-004",
+          "posicion": "Abuelo materno",
+          "fuente": "ejemplares/hembras/LOS-004-zugali.md"
+        },
+        {
+          "ejemplar": "LOS-005",
+          "posicion": "Abuelo paterno",
+          "fuente": "ejemplares/hembras/LOS-005-zadora-ii.md"
+        },
+        {
+          "ejemplar": "LOS-005",
+          "posicion": "Abuelo materno",
+          "fuente": "ejemplares/hembras/LOS-005-zadora-ii.md"
+        }
+      ]
+    },
+    {
+      "id": "982009101025634",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-007",
+          "posicion": "Madre",
+          "fuente": "ejemplares/hembras/LOS-007-maragata.md"
+        }
+      ]
+    },
+    {
+      "id": "982009102185665",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-001",
+          "posicion": "Abuelo paterno",
+          "fuente": "ejemplares/hembras/LOS-001-zamora.md"
+        },
+        {
+          "ejemplar": "LOS-001",
+          "posicion": "Abuelo materno",
+          "fuente": "ejemplares/hembras/LOS-001-zamora.md"
+        },
+        {
+          "ejemplar": "LOS-002",
+          "posicion": "Abuelo paterno",
+          "fuente": "ejemplares/hembras/LOS-002-comisaria.md"
+        },
+        {
+          "ejemplar": "LOS-002",
+          "posicion": "Abuelo materno",
+          "fuente": "ejemplares/hembras/LOS-002-comisaria.md"
+        },
+        {
+          "ejemplar": "LOS-003",
+          "posicion": "Abuelo paterno",
+          "fuente": "ejemplares/hembras/LOS-003-cazorla.md"
+        },
+        {
+          "ejemplar": "LOS-003",
+          "posicion": "Abuelo materno",
+          "fuente": "ejemplares/hembras/LOS-003-cazorla.md"
+        }
+      ]
+    },
+    {
+      "id": "982009104467802",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-006",
+          "posicion": "Abuela paterna",
+          "fuente": "ejemplares/hembras/LOS-006-albalapa.md"
+        },
+        {
+          "ejemplar": "LOS-006",
+          "posicion": "Abuela materna",
+          "fuente": "ejemplares/hembras/LOS-006-albalapa.md"
+        }
+      ]
+    },
+    {
+      "id": "982009105374653",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-009",
+          "posicion": "Abuela paterna",
+          "fuente": "ejemplares/sementales/LOS-009-salomon.md"
+        },
+        {
+          "ejemplar": "LOS-009",
+          "posicion": "Abuela materna",
+          "fuente": "ejemplares/sementales/LOS-009-salomon.md"
+        }
+      ]
+    },
+    {
+      "id": "982009105424552",
+      "apariciones": [
+        {
+          "ejemplar": "LOS-005",
+          "posicion": "Madre",
+          "fuente": "ejemplares/hembras/LOS-005-zadora-ii.md"
+        },
+        {
+          "ejemplar": "LOS-008",
+          "posicion": "Abuela paterna",
+          "fuente": "ejemplares/hembras/LOS-008-lula.md"
+        }
+      ]
+    }
+  ],
+  "filiaciones": [
+    {
+      "descendiente": "724080880089948",
+      "rol": "padre",
+      "alternativas": {
+        "982009102185665": [
+          "LOS-003"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880089967",
+      "rol": "madre",
+      "alternativas": {
+        "724080880089855": [
+          "LOS-001",
+          "LOS-002"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880089967",
+      "rol": "padre",
+      "alternativas": {
+        "982009102185665": [
+          "LOS-001",
+          "LOS-002",
+          "LOS-003"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880089968",
+      "rol": "madre",
+      "alternativas": {
+        "0001E02920": [
+          "LOS-007"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880089968",
+      "rol": "padre",
+      "alternativas": {
+        "724080880054835": [
+          "LOS-007"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090103",
+      "rol": "madre",
+      "alternativas": {
+        "724080880054918": [
+          "LOS-004"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090103",
+      "rol": "padre",
+      "alternativas": {
+        "982009100775480": [
+          "LOS-004"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090111",
+      "rol": "madre",
+      "alternativas": {
+        "724080880054918": [
+          "LOS-004"
+        ],
+        "982009100639750": [
+          "LOS-005"
+        ]
+      },
+      "estado": "contradictorio"
+    },
+    {
+      "descendiente": "724080880090111",
+      "rol": "padre",
+      "alternativas": {
+        "982009100775480": [
+          "LOS-004",
+          "LOS-005"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090124",
+      "rol": "madre",
+      "alternativas": {
+        "982009105374653": [
+          "LOS-009"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090124",
+      "rol": "padre",
+      "alternativas": {
+        "982009100725193": [
+          "LOS-009"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090313",
+      "rol": "madre",
+      "alternativas": {
+        "982009104467802": [
+          "LOS-006"
+        ],
+        "982009105424552": [
+          "LOS-008"
+        ],
+        "982009105374653": [
+          "LOS-009"
+        ]
+      },
+      "estado": "contradictorio"
+    },
+    {
+      "descendiente": "724080880090313",
+      "rol": "padre",
+      "alternativas": {
+        "982009100725193": [
+          "LOS-006",
+          "LOS-008",
+          "LOS-009"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090463",
+      "rol": "madre",
+      "alternativas": {
+        "982009104467802": [
+          "LOS-006"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090463",
+      "rol": "padre",
+      "alternativas": {
+        "982009100725193": [
+          "LOS-006"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090486",
+      "rol": "madre",
+      "alternativas": {
+        "724080880089855": [
+          "LOS-001"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090486",
+      "rol": "padre",
+      "alternativas": {
+        "982009102185665": [
+          "LOS-001"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090493",
+      "rol": "madre",
+      "alternativas": {
+        "724080880089855": [
+          "LOS-002"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "724080880090493",
+      "rol": "padre",
+      "alternativas": {
+        "982009102185665": [
+          "LOS-002"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "982009101025634",
+      "rol": "madre",
+      "alternativas": {
+        "0001E02920": [
+          "LOS-007"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "982009101025634",
+      "rol": "padre",
+      "alternativas": {
+        "724080880054835": [
+          "LOS-007"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "982009105424552",
+      "rol": "madre",
+      "alternativas": {
+        "982009100639750": [
+          "LOS-005"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    },
+    {
+      "descendiente": "982009105424552",
+      "rol": "padre",
+      "alternativas": {
+        "982009100775480": [
+          "LOS-005"
+        ]
+      },
+      "estado": "documentado_no_validado"
+    }
+  ]
+}
